@@ -60,7 +60,7 @@ export function CashflowFormPage({ mode }: CashflowFormPageProps) {
 
   return (
     <section className="page-section">
-      <div className="toolbar-card"><div className="toolbar-title"><h2>Cash Flow</h2></div></div>
+      <div className="toolbar-card"><div className="toolbar-title"><h2>Arus Kas</h2></div></div>
       <FlashAlert message={error} tone="danger" />
       <form className="page-card" onSubmit={onSubmit}>
         <FormField label="Tanggal"><input className="form-control" type="date" value={state.tanggal} onChange={event => setState(current => ({ ...current, tanggal: event.target.value }))} /></FormField>

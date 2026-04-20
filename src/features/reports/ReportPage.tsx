@@ -12,7 +12,7 @@ export function ReportPage({ kind }: ReportPageProps) {
   const title = useMemo(() => {
     if (kind === "transaksi") return "Transaksi";
     if (kind === "pemasukan") return "Pemasukan";
-    return "Cash Flow";
+    return "Arus Kas";
   }, [kind]);
 
   const baseUrl = `/api/reports/${kind}?scope=${scope}&date=${encodeURIComponent(date)}`;
@@ -38,7 +38,7 @@ export function ReportPage({ kind }: ReportPageProps) {
           </div>
         </div>
         <div className="report-actions">
-          <a className="btn btn-primary" href={`${baseUrl}&format=html`} target="_blank" rel="noreferrer">Print</a>
+          <a className="btn btn-primary" href={`${baseUrl}&format=html`} target="_blank" rel="noreferrer">Cetak</a>
           <a className="btn btn-success" href={`${baseUrl}&format=excel`} target="_blank" rel="noreferrer">Excel</a>
           <a className="btn btn-info" href={`${baseUrl}&format=pdf`} target="_blank" rel="noreferrer">PDF</a>
         </div>

@@ -13,7 +13,7 @@ export function redirect(location: string, status = 302) {
   });
 }
 
-export function notFound(message = "Not found") {
+export function notFound(message = "Data tidak ditemukan") {
   return json({ error: message }, { status: 404 });
 }
 
@@ -21,10 +21,10 @@ export function badRequest(message: string, details?: string) {
   return json({ error: message, details }, { status: 400 });
 }
 
-export function unauthorized(message = "Unauthorized") {
+export function unauthorized(message = "Tidak memiliki akses") {
   return json({ error: message }, { status: 401 });
 }
 
-export function forbidden(message = "Forbidden") {
+export function forbidden(message = "Akses ditolak") {
   return json({ error: message }, { status: 403 });
 }

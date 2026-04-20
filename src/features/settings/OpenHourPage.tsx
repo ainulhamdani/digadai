@@ -29,7 +29,7 @@ export function OpenHourPage() {
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     await apiPostJson("/api/settings/open-hour", state, "PUT");
-    setMessage("Data has been updated");
+    setMessage("Data berhasil diperbarui");
   }
 
   return (

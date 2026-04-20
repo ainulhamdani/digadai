@@ -21,7 +21,7 @@ export function CashflowListPage() {
     <section className="page-section">
       <div className="toolbar-card">
         <div className="toolbar-title">
-          <h2>Cash Flow</h2>
+          <h2>Arus Kas</h2>
         </div>
         <Link className="btn btn-info" to="/admin/cashflow/add">Tambah Data</Link>
       </div>

@@ -26,7 +26,7 @@ export function LoginPage() {
       setSession(session);
       navigate("/admin");
     } catch (caught) {
-      const message = caught instanceof HttpError ? caught.message : "Login gagal";
+      const message = caught instanceof HttpError ? caught.message : "Gagal masuk";
       setError(message);
     } finally {
       setSubmitting(false);
@@ -45,7 +45,7 @@ export function LoginPage() {
 
       <section className="card login-card">
         <form onSubmit={onSubmit}>
-          <legend>Login Admin</legend>
+          <legend>Masuk Admin</legend>
           <FlashAlert message={error} tone="danger" />
           <div className="form-row">
             <label className="form-label" htmlFor="u">
@@ -65,7 +65,7 @@ export function LoginPage() {
           </div>
           <div className="form-actions">
             <button className="btn btn-success" type="submit" disabled={submitting}>
-              {submitting ? "Processing..." : "Login"}
+              {submitting ? "Memproses..." : "Masuk"}
             </button>
           </div>
         </form>

@@ -164,7 +164,7 @@ export function TransaksiFormPage({ mode }: TransaksiFormPageProps) {
 
         <div className="form-actions">
           <button className="btn btn-primary" type="submit" disabled={submitting}>
-            {submitting ? "Processing..." : "Simpan"}
+            {submitting ? "Memproses..." : "Simpan"}
           </button>
           <Link className="btn btn-success" to="/admin/transaksi">
             Kembali

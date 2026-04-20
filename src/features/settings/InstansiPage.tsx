@@ -23,7 +23,7 @@ export function InstansiPage() {
     const file = fileInput?.files?.[0];
     if (file) formData.set("logo", file);
     await apiPostForm("/api/settings/instansi", formData, "PUT");
-    setMessage("Data has been updated");
+    setMessage("Data berhasil diperbarui");
   }
 
   if (!state) return <div className="page-loading">Memuat instansi...</div>;

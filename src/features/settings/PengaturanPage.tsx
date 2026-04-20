@@ -36,7 +36,7 @@ export function PengaturanPage() {
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     await apiPostJson("/api/settings/pengaturan", state, "PUT");
-    setMessage("Data has been updated");
+    setMessage("Data berhasil diperbarui");
   }
 
   const readOnly = session?.user.level !== "Super Admin";

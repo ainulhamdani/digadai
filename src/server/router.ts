@@ -93,7 +93,7 @@ export async function handleApi(request: Request) {
         },
       });
     } catch (caught) {
-      return unauthorized(caught instanceof Error ? caught.message : "Invalid credentials");
+      return unauthorized(caught instanceof Error ? caught.message : "Username atau password tidak valid");
     }
   }
 

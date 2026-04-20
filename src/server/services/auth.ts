@@ -136,7 +136,7 @@ export async function login(username: string, password: string) {
     [username],
   );
   if (!admin || admin.password !== md5(password)) {
-    throw new Error("Invalid credentials");
+    throw new Error("Username atau password tidak valid");
   }
 
   if (admin.level === "Pegawai" && !(await isWorkingHour(admin.branch))) {

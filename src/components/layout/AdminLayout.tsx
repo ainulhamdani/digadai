@@ -31,12 +31,12 @@ export function AdminLayout() {
         ],
       },
       {
-        label: isMigrated ? "Cash Flow" : "Pemasukan",
+        label: isMigrated ? "Arus Kas" : "Pemasukan",
         icon: "icon-download-alt",
         children: isMigrated
           ? [
-              { to: "/admin/cashflow/add", label: "CashFlow Baru" },
-              { to: "/admin/cashflow", label: "Daftar CashFlow" },
+              { to: "/admin/cashflow/add", label: "Arus Kas Baru" },
+              { to: "/admin/cashflow", label: "Daftar Arus Kas" },
             ]
           : [
               { to: "/admin/pemasukan/add", label: "Pemasukan Baru" },
@@ -58,7 +58,7 @@ export function AdminLayout() {
         children: isMigrated
           ? [
               { to: "/admin/laporan/transaksi", label: "Laporan Transaksi" },
-              { to: "/admin/laporan/cashflow", label: "Laporan Cash Flow" },
+              { to: "/admin/laporan/cashflow", label: "Laporan Arus Kas" },
             ]
           : [
               { to: "/admin/laporan/transaksi", label: "Laporan Transaksi" },
@@ -121,7 +121,7 @@ export function AdminLayout() {
             <div className="nav-dropdown-menu account-menu">
               <NavLink to="/admin/password">Ubah Password</NavLink>
               <button type="button" onClick={logout}>
-                Logout
+                Keluar
               </button>
             </div>
           </div>
